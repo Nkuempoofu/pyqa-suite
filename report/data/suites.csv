@@ -1,81 +1,81 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"Sorting low-to-high puts prices in ascending order.","83","test_sort_products_by_price_low_to_high [edge]","tests","2026-12-06","passed","2026-12-06","TestProducts","test_products","",""
-"GET /posts returns 200 with the complete list of 100 posts.","35","test_get_all_posts_returns_200_and_full_list [edge]","tests","2026-12-06","passed","2026-12-06","TestApi","test_api","",""
-"Continue shopping navigates back to the inventory page.","1103","test_continue_shopping_returns_to_products [edge]","tests","2026-12-06","passed","2026-12-06","TestCart","test_cart","",""
-"The inventory page shows all 6 products.","22","test_all_products_are_displayed [edge]","tests","2026-12-06","passed","2026-12-06","TestProducts","test_products","",""
-"POST /posts creates a resource and echoes it back with an ID.","30","test_create_post_returns_201_with_new_id [edge]","tests","2026-12-06","passed","2026-12-06","TestApi","test_api","",""
-"The order summary shows a total greater than the item price alone.","5930","test_order_total_includes_tax [chrome]","tests","2026-12-06","passed","2026-12-06","TestCheckout","test_checkout","",""
-"Continue shopping navigates back to the inventory page.","2108","test_continue_shopping_returns_to_products [chrome]","tests","2026-12-06","passed","2026-12-06","TestCart","test_cart","",""
-"GET /posts responds within 3 seconds.","24","test_response_time_is_acceptable [chrome]","tests","2026-12-06","passed","2026-12-06","TestApi","test_api","",""
-"GET on an ID that does not exist returns 404, not a server error.","20","test_get_nonexistent_post_returns_404 [chrome]","tests","2026-12-06","passed","2026-12-06","TestApi","test_api","",""
-"Submitting customer info without a first name shows an error.","5373","test_checkout_requires_first_name [chrome]","tests","2026-12-06","passed","2026-12-06","TestCheckout","test_checkout","",""
+"Wrong password, unknown user, and missing username each show
+        the correct error message and block entry.","1016","test_invalid_credentials_are_rejected[standard_user-wrong_password-Username and password do not match] [edge]","tests","2026-12-07","passed","2026-12-07","TestLogin","test_login","",""
+"Continue shopping navigates back to the inventory page.","1091","test_continue_shopping_returns_to_products [chrome]","tests","2026-12-07","passed","2026-12-07","TestCart","test_cart","",""
+"GET /posts/1 returns a post with all required fields.","36","test_get_single_post_has_expected_schema [edge]","tests","2026-12-07","passed","2026-12-07","TestApi","test_api","",""
+"Wrong password, unknown user, and missing username each show
+        the correct error message and block entry.","927","test_invalid_credentials_are_rejected[standard_user-wrong_password-Username and password do not match] [chrome]","tests","2026-12-07","passed","2026-12-07","TestLogin","test_login","",""
 "Every valid user type lands on the inventory page - including the
         intentionally slow performance_glitch_user, which exercises the
-        framework's explicit waits.","934","test_valid_users_can_login[problem_user] [edge]","tests","2026-12-06","passed","2026-12-06","TestLogin","test_login","",""
-"DELETE /posts/1 completes without error.","25","test_delete_post_returns_200 [edge]","tests","2026-12-06","passed","2026-12-06","TestApi","test_api","",""
-"Sorting Z-to-A puts product names in reverse alphabetical order.","85","test_sort_products_by_name_z_to_a [edge]","tests","2026-12-06","passed","2026-12-06","TestProducts","test_products","",""
-"The inventory page shows all 6 products.","19","test_all_products_are_displayed [chrome]","tests","2026-12-06","passed","2026-12-06","TestProducts","test_products","",""
-"Products added on the inventory page show up in the cart.","1664","test_added_products_appear_in_cart [edge]","tests","2026-12-06","passed","2026-12-06","TestCart","test_cart","",""
-"A user can add a product, check out, and see the order confirmation.","2944","test_complete_checkout_end_to_end [chrome]","tests","2026-12-06","passed","2026-12-06","TestCheckout","test_checkout","",""
-"Wrong password, unknown user, and missing username each show
-        the correct error message and block entry.","865","test_invalid_credentials_are_rejected[-secret_sauce-Username is required] [chrome]","tests","2026-12-06","passed","2026-12-06","TestLogin","test_login","",""
-"DELETE /posts/1 completes without error.","26","test_delete_post_returns_200 [chrome]","tests","2026-12-06","passed","2026-12-06","TestApi","test_api","",""
-"GET on an ID that does not exist returns 404, not a server error.","23","test_get_nonexistent_post_returns_404 [edge]","tests","2026-12-06","passed","2026-12-06","TestApi","test_api","",""
+        framework's explicit waits.","942","test_valid_users_can_login[standard_user] [chrome]","tests","2026-12-07","passed","2026-12-07","TestLogin","test_login","",""
+"A user can add a product, check out, and see the order confirmation.","3102","test_complete_checkout_end_to_end [edge]","tests","2026-12-07","passed","2026-12-07","TestCheckout","test_checkout","",""
+"GET /posts/1 returns a post with all required fields.","32","test_get_single_post_has_expected_schema [chrome]","tests","2026-12-07","passed","2026-12-07","TestApi","test_api","",""
+"PUT /posts/1 updates the resource and returns the new values.","162","test_update_post_returns_200_with_changes [edge]","tests","2026-12-07","passed","2026-12-07","TestApi","test_api","",""
+"The inventory page shows all 6 products.","19","test_all_products_are_displayed [chrome]","tests","2026-12-07","passed","2026-12-07","TestProducts","test_products","",""
+"A fresh session has no items in the cart.","5602","test_cart_is_empty_by_default [edge]","tests","2026-12-07","passed","2026-12-07","TestCart","test_cart","",""
+"Adding a product shows 1 on the cart badge.","563","test_add_product_updates_cart_badge [chrome]","tests","2026-12-07","passed","2026-12-07","TestProducts","test_products","",""
 "DEFECT (documented): sorting Z-A does nothing for problem_user.
 
         Expected for a healthy user: names in reverse alphabetical order.
         Actual for problem_user: order unchanged. This test asserts the
         defect is still present, demonstrating defect isolation per user type.
-        ","1018","test_problem_user_has_broken_sorting_defect [edge]","tests","2026-12-06","passed","2026-12-06","TestKnownDefects","test_products","",""
-"Removing the only product clears the cart badge.","12655","test_remove_product_clears_cart_badge [chrome]","tests","2026-12-06","passed","2026-12-06","TestProducts","test_products","",""
-"Every valid user type lands on the inventory page - including the
-        intentionally slow performance_glitch_user, which exercises the
-        framework's explicit waits.","5946","test_valid_users_can_login[performance_glitch_user] [edge]","tests","2026-12-06","passed","2026-12-06","TestLogin","test_login","",""
-"Every valid user type lands on the inventory page - including the
-        intentionally slow performance_glitch_user, which exercises the
-        framework's explicit waits.","899","test_valid_users_can_login[problem_user] [chrome]","tests","2026-12-06","passed","2026-12-06","TestLogin","test_login","",""
-"A locked-out user cannot log in even with correct credentials.","926","test_locked_out_user_is_blocked [chrome]","tests","2026-12-06","passed","2026-12-06","TestLogin","test_login","",""
-"Adding a product shows 1 on the cart badge.","1073","test_add_product_updates_cart_badge [chrome]","tests","2026-12-06","passed","2026-12-06","TestProducts","test_products","",""
-"PUT /posts/1 updates the resource and returns the new values.","37","test_update_post_returns_200_with_changes [chrome]","tests","2026-12-06","passed","2026-12-06","TestApi","test_api","",""
-"GET /posts/1 returns a post with all required fields.","21","test_get_single_post_has_expected_schema [chrome]","tests","2026-12-06","passed","2026-12-06","TestApi","test_api","",""
-"Products added on the inventory page show up in the cart.","3175","test_added_products_appear_in_cart [chrome]","tests","2026-12-06","passed","2026-12-06","TestCart","test_cart","",""
-"Adding a product shows 1 on the cart badge.","567","test_add_product_updates_cart_badge [edge]","tests","2026-12-06","passed","2026-12-06","TestProducts","test_products","",""
-"A locked-out user cannot log in even with correct credentials.","968","test_locked_out_user_is_blocked [edge]","tests","2026-12-06","passed","2026-12-06","TestLogin","test_login","",""
-"Every valid user type lands on the inventory page - including the
-        intentionally slow performance_glitch_user, which exercises the
-        framework's explicit waits.","5924","test_valid_users_can_login[performance_glitch_user] [chrome]","tests","2026-12-06","passed","2026-12-06","TestLogin","test_login","",""
+        ","958","test_problem_user_has_broken_sorting_defect [chrome]","tests","2026-12-07","passed","2026-12-07","TestKnownDefects","test_products","",""
+"DELETE /posts/1 completes without error.","80","test_delete_post_returns_200 [edge]","tests","2026-12-07","passed","2026-12-07","TestApi","test_api","",""
+"A locked-out user cannot log in even with correct credentials.","1037","test_locked_out_user_is_blocked [edge]","tests","2026-12-07","passed","2026-12-07","TestLogin","test_login","",""
+"The order summary shows a total greater than the item price alone.","2365","test_order_total_includes_tax [chrome]","tests","2026-12-07","passed","2026-12-07","TestCheckout","test_checkout","",""
+"A user can add a product, check out, and see the order confirmation.","2977","test_complete_checkout_end_to_end [chrome]","tests","2026-12-07","passed","2026-12-07","TestCheckout","test_checkout","",""
 "Wrong password, unknown user, and missing username each show
-        the correct error message and block entry.","935","test_invalid_credentials_are_rejected[unknown_user-secret_sauce-Username and password do not match] [edge]","tests","2026-12-06","passed","2026-12-06","TestLogin","test_login","",""
-"Wrong password, unknown user, and missing username each show
-        the correct error message and block entry.","898","test_invalid_credentials_are_rejected[-secret_sauce-Username is required] [edge]","tests","2026-12-06","passed","2026-12-06","TestLogin","test_login","",""
+        the correct error message and block entry.","932","test_invalid_credentials_are_rejected[unknown_user-secret_sauce-Username and password do not match] [chrome]","tests","2026-12-07","passed","2026-12-07","TestLogin","test_login","",""
+"Products added on the inventory page show up in the cart.","1687","test_added_products_appear_in_cart [edge]","tests","2026-12-07","passed","2026-12-07","TestCart","test_cart","",""
+"The inventory page shows all 6 products.","24","test_all_products_are_displayed [edge]","tests","2026-12-07","passed","2026-12-07","TestProducts","test_products","",""
+"GET /posts responds within 3 seconds.","37","test_response_time_is_acceptable [edge]","tests","2026-12-07","passed","2026-12-07","TestApi","test_api","",""
 "Every valid user type lands on the inventory page - including the
         intentionally slow performance_glitch_user, which exercises the
-        framework's explicit waits.","909","test_valid_users_can_login[standard_user] [chrome]","tests","2026-12-06","passed","2026-12-06","TestLogin","test_login","",""
-"A user can add a product, check out, and see the order confirmation.","2951","test_complete_checkout_end_to_end [edge]","tests","2026-12-06","passed","2026-12-06","TestCheckout","test_checkout","",""
-"GET /posts returns 200 with the complete list of 100 posts.","37","test_get_all_posts_returns_200_and_full_list [chrome]","tests","2026-12-06","passed","2026-12-06","TestApi","test_api","",""
+        framework's explicit waits.","1015","test_valid_users_can_login[problem_user] [edge]","tests","2026-12-07","passed","2026-12-07","TestLogin","test_login","",""
 "Every valid user type lands on the inventory page - including the
         intentionally slow performance_glitch_user, which exercises the
-        framework's explicit waits.","941","test_valid_users_can_login[standard_user] [edge]","tests","2026-12-06","passed","2026-12-06","TestLogin","test_login","",""
-"Wrong password, unknown user, and missing username each show
-        the correct error message and block entry.","922","test_invalid_credentials_are_rejected[standard_user-wrong_password-Username and password do not match] [chrome]","tests","2026-12-06","passed","2026-12-06","TestLogin","test_login","",""
-"GET /posts responds within 3 seconds.","23","test_response_time_is_acceptable [edge]","tests","2026-12-06","passed","2026-12-06","TestApi","test_api","",""
-"Sorting low-to-high puts prices in ascending order.","77","test_sort_products_by_price_low_to_high [chrome]","tests","2026-12-06","passed","2026-12-06","TestProducts","test_products","",""
-"Sorting Z-to-A puts product names in reverse alphabetical order.","76","test_sort_products_by_name_z_to_a [chrome]","tests","2026-12-06","passed","2026-12-06","TestProducts","test_products","",""
-"Submitting customer info without a first name shows an error.","2347","test_checkout_requires_first_name [edge]","tests","2026-12-06","passed","2026-12-06","TestCheckout","test_checkout","",""
-"A fresh session has no items in the cart.","5569","test_cart_is_empty_by_default [edge]","tests","2026-12-06","passed","2026-12-06","TestCart","test_cart","",""
+        framework's explicit waits.","1000","test_valid_users_can_login[standard_user] [edge]","tests","2026-12-07","passed","2026-12-07","TestLogin","test_login","",""
+"Continue shopping navigates back to the inventory page.","1119","test_continue_shopping_returns_to_products [edge]","tests","2026-12-07","passed","2026-12-07","TestCart","test_cart","",""
+"POST /posts creates a resource and echoes it back with an ID.","74","test_create_post_returns_201_with_new_id [edge]","tests","2026-12-07","passed","2026-12-07","TestApi","test_api","",""
+"GET /posts returns 200 with the complete list of 100 posts.","109","test_get_all_posts_returns_200_and_full_list [edge]","tests","2026-12-07","passed","2026-12-07","TestApi","test_api","",""
+"Sorting low-to-high puts prices in ascending order.","74","test_sort_products_by_price_low_to_high [chrome]","tests","2026-12-07","passed","2026-12-07","TestProducts","test_products","",""
+"GET /posts responds within 3 seconds.","31","test_response_time_is_acceptable [chrome]","tests","2026-12-07","passed","2026-12-07","TestApi","test_api","",""
+"Sorting Z-to-A puts product names in reverse alphabetical order.","77","test_sort_products_by_name_z_to_a [chrome]","tests","2026-12-07","passed","2026-12-07","TestProducts","test_products","",""
+"Sorting Z-to-A puts product names in reverse alphabetical order.","93","test_sort_products_by_name_z_to_a [edge]","tests","2026-12-07","passed","2026-12-07","TestProducts","test_products","",""
+"Every valid user type lands on the inventory page - including the
+        intentionally slow performance_glitch_user, which exercises the
+        framework's explicit waits.","936","test_valid_users_can_login[problem_user] [chrome]","tests","2026-12-07","passed","2026-12-07","TestLogin","test_login","",""
+"Every valid user type lands on the inventory page - including the
+        intentionally slow performance_glitch_user, which exercises the
+        framework's explicit waits.","5950","test_valid_users_can_login[performance_glitch_user] [chrome]","tests","2026-12-07","passed","2026-12-07","TestLogin","test_login","",""
+"Products added on the inventory page show up in the cart.","1649","test_added_products_appear_in_cart [chrome]","tests","2026-12-07","passed","2026-12-07","TestCart","test_cart","",""
+"A fresh session has no items in the cart.","5583","test_cart_is_empty_by_default [chrome]","tests","2026-12-07","passed","2026-12-07","TestCart","test_cart","",""
+"Removing the only product clears the cart badge.","11624","test_remove_product_clears_cart_badge [chrome]","tests","2026-12-07","passed","2026-12-07","TestProducts","test_products","",""
+"GET on an ID that does not exist returns 404, not a server error.","36","test_get_nonexistent_post_returns_404 [edge]","tests","2026-12-07","passed","2026-12-07","TestApi","test_api","",""
 "DEFECT (documented): sorting Z-A does nothing for problem_user.
 
         Expected for a healthy user: names in reverse alphabetical order.
         Actual for problem_user: order unchanged. This test asserts the
         defect is still present, demonstrating defect isolation per user type.
-        ","974","test_problem_user_has_broken_sorting_defect [chrome]","tests","2026-12-06","passed","2026-12-06","TestKnownDefects","test_products","",""
-"GET /posts/1 returns a post with all required fields.","20","test_get_single_post_has_expected_schema [edge]","tests","2026-12-06","passed","2026-12-06","TestApi","test_api","",""
-"The order summary shows a total greater than the item price alone.","2398","test_order_total_includes_tax [edge]","tests","2026-12-06","passed","2026-12-06","TestCheckout","test_checkout","",""
-"Removing the only product clears the cart badge.","11608","test_remove_product_clears_cart_badge [edge]","tests","2026-12-06","passed","2026-12-06","TestProducts","test_products","",""
+        ","1103","test_problem_user_has_broken_sorting_defect [edge]","tests","2026-12-07","passed","2026-12-07","TestKnownDefects","test_products","",""
+"Every valid user type lands on the inventory page - including the
+        intentionally slow performance_glitch_user, which exercises the
+        framework's explicit waits.","6007","test_valid_users_can_login[performance_glitch_user] [edge]","tests","2026-12-07","passed","2026-12-07","TestLogin","test_login","",""
+"DELETE /posts/1 completes without error.","102","test_delete_post_returns_200 [chrome]","tests","2026-12-07","passed","2026-12-07","TestApi","test_api","",""
 "Wrong password, unknown user, and missing username each show
-        the correct error message and block entry.","927","test_invalid_credentials_are_rejected[unknown_user-secret_sauce-Username and password do not match] [chrome]","tests","2026-12-06","passed","2026-12-06","TestLogin","test_login","",""
+        the correct error message and block entry.","854","test_invalid_credentials_are_rejected[-secret_sauce-Username is required] [chrome]","tests","2026-12-07","passed","2026-12-07","TestLogin","test_login","",""
+"Removing the only product clears the cart badge.","11706","test_remove_product_clears_cart_badge [edge]","tests","2026-12-07","passed","2026-12-07","TestProducts","test_products","",""
 "Wrong password, unknown user, and missing username each show
-        the correct error message and block entry.","935","test_invalid_credentials_are_rejected[standard_user-wrong_password-Username and password do not match] [edge]","tests","2026-12-06","passed","2026-12-06","TestLogin","test_login","",""
-"PUT /posts/1 updates the resource and returns the new values.","32","test_update_post_returns_200_with_changes [edge]","tests","2026-12-06","passed","2026-12-06","TestApi","test_api","",""
-"A fresh session has no items in the cart.","6062","test_cart_is_empty_by_default [chrome]","tests","2026-12-06","passed","2026-12-06","TestCart","test_cart","",""
-"POST /posts creates a resource and echoes it back with an ID.","31","test_create_post_returns_201_with_new_id [chrome]","tests","2026-12-06","passed","2026-12-06","TestApi","test_api","",""
+        the correct error message and block entry.","1018","test_invalid_credentials_are_rejected[unknown_user-secret_sauce-Username and password do not match] [edge]","tests","2026-12-07","passed","2026-12-07","TestLogin","test_login","",""
+"Sorting low-to-high puts prices in ascending order.","131","test_sort_products_by_price_low_to_high [edge]","tests","2026-12-07","passed","2026-12-07","TestProducts","test_products","",""
+"Adding a product shows 1 on the cart badge.","582","test_add_product_updates_cart_badge [edge]","tests","2026-12-07","passed","2026-12-07","TestProducts","test_products","",""
+"GET on an ID that does not exist returns 404, not a server error.","34","test_get_nonexistent_post_returns_404 [chrome]","tests","2026-12-07","passed","2026-12-07","TestApi","test_api","",""
+"Submitting customer info without a first name shows an error.","2391","test_checkout_requires_first_name [chrome]","tests","2026-12-07","passed","2026-12-07","TestCheckout","test_checkout","",""
+"A locked-out user cannot log in even with correct credentials.","922","test_locked_out_user_is_blocked [chrome]","tests","2026-12-07","passed","2026-12-07","TestLogin","test_login","",""
+"Wrong password, unknown user, and missing username each show
+        the correct error message and block entry.","971","test_invalid_credentials_are_rejected[-secret_sauce-Username is required] [edge]","tests","2026-12-07","passed","2026-12-07","TestLogin","test_login","",""
+"The order summary shows a total greater than the item price alone.","2464","test_order_total_includes_tax [edge]","tests","2026-12-07","passed","2026-12-07","TestCheckout","test_checkout","",""
+"POST /posts creates a resource and echoes it back with an ID.","99","test_create_post_returns_201_with_new_id [chrome]","tests","2026-12-07","passed","2026-12-07","TestApi","test_api","",""
+"Submitting customer info without a first name shows an error.","2439","test_checkout_requires_first_name [edge]","tests","2026-12-07","passed","2026-12-07","TestCheckout","test_checkout","",""
+"PUT /posts/1 updates the resource and returns the new values.","237","test_update_post_returns_200_with_changes [chrome]","tests","2026-12-07","passed","2026-12-07","TestApi","test_api","",""
+"GET /posts returns 200 with the complete list of 100 posts.","70","test_get_all_posts_returns_200_and_full_list [chrome]","tests","2026-12-07","passed","2026-12-07","TestApi","test_api","",""
