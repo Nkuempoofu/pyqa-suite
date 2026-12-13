@@ -1,1 +1,1 @@
-{"reportName":"PyQA Suite - Test Report","testRuns":[],"statistic":{"failed":0,"broken":0,"skipped":0,"passed":52,"unknown":0,"total":52},"time":{"start":1797080762946,"stop":1797080843125,"duration":80179,"minDuration":19,"maxDuration":12662,"sumDuration":99096}}
+{"reportName":"PyQA Suite - Test Report","testRuns":[],"statistic":{"failed":0,"broken":0,"skipped":0,"passed":52,"unknown":0,"total":52},"time":{"start":1797159473656,"stop":1797159560289,"duration":86633,"minDuration":19,"maxDuration":12649,"sumDuration":100981}}
