@@ -1,1 +1,1 @@
-{"name":"PyQA Suite - Test Report","stats":{"failed":0,"broken":1,"skipped":0,"passed":51,"unknown":0,"total":52},"status":"broken","duration":412441,"createdAt":1797249117891,"plugin":"Allure2","meta":{"reportId":"ae2e9b2d-475b-4bf8-ba47-d387d5991fe5","singleFile":false}}
+{"name":"PyQA Suite - Test Report","stats":{"failed":0,"broken":1,"skipped":0,"passed":51,"unknown":0,"total":52},"status":"broken","duration":417486,"createdAt":1797357207379,"plugin":"Allure2","meta":{"reportId":"516e9ed6-2891-452d-9e3c-f6fc6aebf7e3","singleFile":false}}
